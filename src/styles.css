@@ -26,6 +26,8 @@ h1 { font-family: var(--font-sans); font-weight: 700; letter-spacing: -0.055em; 
   --theme-subtle: #85857d;
   --theme-surface: #fffefa;
   --theme-border: rgba(23, 23, 19, .14);
+  --home-social-bg: #171713;
+  --home-social-fg: #fff;
 }
 
 html[data-theme="dark"] {
@@ -40,6 +42,8 @@ html[data-theme="dark"] {
   --theme-subtle: #9a9d94;
   --theme-surface: #242521;
   --theme-border: rgba(241, 238, 230, .16);
+  --home-social-bg: #fff;
+  --home-social-fg: #171713;
 }
 
 body, section, article, .site-header { transition: background-color .2s ease, color .2s ease, border-color .2s ease; }

@@ -6,13 +6,13 @@ export default function Home() {
   return (
     <section className="relative flex min-h-[calc(100svh-76px)] scroll-mt-[76px] items-center overflow-hidden bg-[#f5f4ef] pt-[76px] pb-12 max-[900px]:min-h-0 max-[900px]:py-16 max-[580px]:scroll-mt-[66px]" id="home">
       <div className="pointer-events-none absolute left-[26%] top-[8%] size-5 rounded-full bg-[#6d7950]/30 blur-[9px]" />
-      <div className="mx-auto grid w-[min(1426px,calc(100%-110px))] grid-cols-[minmax(0,1fr)_406px] items-center gap-20 max-[1000px]:w-[min(100%-64px,900px)] max-[1000px]:grid-cols-[minmax(0,1fr)_340px] max-[1000px]:gap-10 max-[760px]:grid-cols-1 max-[760px]:gap-12 max-[580px]:w-[calc(100%-40px)]">
-        <div className="relative z-10">
+      <div className="mx-auto grid w-[min(1426px,calc(100%-110px))] grid-cols-[minmax(0,1fr)_406px] items-center gap-20 max-[1200px]:w-[min(100%-64px,1100px)] max-[1200px]:grid-cols-[minmax(0,1fr)_340px] max-[1200px]:gap-10 max-[760px]:grid-cols-1 max-[760px]:gap-12 max-[580px]:w-[calc(100%-40px)]">
+        <div className="relative z-10 pl-[75px] text-left max-[760px]:pl-0">
           <p className="mb-9 flex items-center gap-3 text-xs font-semibold uppercase tracking-[.22em] text-[#646960] max-[580px]:mb-7">
             <span className="h-px w-10 bg-[#20212b]" /> Creative Portfolio
           </p>
           <p className="mb-4 text-[22px] font-medium text-[#686d65] max-[580px]:text-lg">Hello, I’m Joey</p>
-          <h1 className="font-sans text-[clamp(64px,7vw,92px)] font-bold leading-[.98] tracking-[-.055em] text-[#20212b] max-[1000px]:text-[clamp(58px,7vw,76px)] max-[580px]:text-[56px]">
+          <h1 className="font-sans text-[clamp(64px,7vw,92px)] font-bold leading-[.98] tracking-[-.055em] text-[#20212b] max-[1200px]:text-[clamp(52px,6vw,72px)] max-[580px]:text-[56px]">
             I’m a<br />
             <span className="text-accent">Web Developer.</span>
           </h1>
@@ -28,11 +28,11 @@ export default function Home() {
             </a>
           </div>
           <div className="mt-10 flex gap-3">
-            <a className="grid size-11 place-items-center rounded-full border border-[#e4e4df] bg-white/70 text-[15px] font-bold text-[#20212b] shadow-sm transition-transform hover:-translate-y-1" href="https://linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a>
-            <a className="grid size-11 place-items-center rounded-full border border-[#e4e4df] bg-white/70 text-lg font-bold text-[#20212b] shadow-sm transition-transform hover:-translate-y-1" href="https://facebook.com/" target="_blank" rel="noreferrer" aria-label="Facebook">f</a>
-            <a className="grid size-11 place-items-center rounded-full border border-[#e4e4df] bg-white/70 text-lg font-bold text-[#20212b] shadow-sm transition-transform hover:-translate-y-1" href="https://tiktok.com/" target="_blank" rel="noreferrer" aria-label="TikTok">♪</a>
-            <a className="grid size-11 place-items-center rounded-full border border-[#e4e4df] bg-white/70 text-lg text-[#20212b] shadow-sm transition-transform hover:-translate-y-1" href="https://instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram">◎</a>
-            <a className="grid size-11 place-items-center rounded-full border border-[#e4e4df] bg-white/70 text-[#20212b] shadow-sm transition-transform hover:-translate-y-1" href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub"><Code2 size={18} /></a>
+            <a className="grid size-11 place-items-center rounded-full border border-[#e4e4df] bg-[var(--home-social-bg)] text-[var(--home-social-fg)] text-[15px] font-bold shadow-sm transition-transform hover:-translate-y-1" href="https://linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a>
+            <a className="grid size-11 place-items-center rounded-full border border-[#e4e4df] bg-[var(--home-social-bg)] text-[var(--home-social-fg)] text-lg font-bold shadow-sm transition-transform hover:-translate-y-1" href="https://facebook.com/" target="_blank" rel="noreferrer" aria-label="Facebook">f</a>
+            <a className="grid size-11 place-items-center rounded-full border border-[#e4e4df] bg-[var(--home-social-bg)] text-[var(--home-social-fg)] text-lg font-bold shadow-sm transition-transform hover:-translate-y-1" href="https://tiktok.com/" target="_blank" rel="noreferrer" aria-label="TikTok">♪</a>
+            <a className="grid size-11 place-items-center rounded-full border border-[#e4e4df] bg-[var(--home-social-bg)] text-[var(--home-social-fg)] text-lg shadow-sm transition-transform hover:-translate-y-1" href="https://instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram">◎</a>
+            <a className="grid size-11 place-items-center rounded-full border border-[#e4e4df] bg-[var(--home-social-bg)] text-[var(--home-social-fg)] shadow-sm transition-transform hover:-translate-y-1" href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub"><Code2 size={18} /></a>
           </div>
         </div>
 

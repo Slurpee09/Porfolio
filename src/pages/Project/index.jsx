@@ -14,7 +14,7 @@ export default function Project() {
   const [filter, setFilter] = useState('All');
   const filters = ['All', 'Branding', 'Product', 'Web'];
   return (
-    <section className="scroll-mt-[76px] py-[110px] max-[580px]:scroll-mt-[66px] max-[580px]:pt-[76px]" id="projects">
+    <section className="py-[110px] max-[580px]:pt-[76px]" id="projects">
       <div className="mx-auto w-[min(1180px,calc(100%-64px))] max-[900px]:w-[min(100%-40px,700px)] max-[580px]:w-[calc(100%-32px)]">
         <p className="mb-[34px] text-[10px] uppercase tracking-[2px] text-[#85857d]">04 — Selected work</p>
         <div className="flex items-end justify-between max-[580px]:flex-col max-[580px]:items-start max-[580px]:gap-[22px]">
